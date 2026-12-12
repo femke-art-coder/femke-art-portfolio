@@ -1,4 +1,4 @@
-Live: https://femke-art.de/
+
 
 ## Projektbeschreibung: 
 Diese Webseite ist meine persönliche digitale Galerie und dient als zentraler Anlaufpunkt für meine künstlerische Arbeit. Sie ist mein erstes eigenständiges Web-Projekt, bei dem ich die Grundlagen der Front-End-Entwicklung (HTML5 & CSS3) innerhalb von 3 Tagen in die Praxis umgesetzt habe.  
